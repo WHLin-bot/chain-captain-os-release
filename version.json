@@ -1,5 +1,5 @@
 {
-  "version": "1.1.0",
-  "url": "https://github.com/WHLin-bot/chain-captain-os-release/releases/download/v1.1.0/ChainCaptainOS.ino.bin",
-  "notes": "ChainCaptain 8-bit OS v1.1.0: 2P ESP-NOW Wireless Link Battle + SYS CLK (RTC/APP)"
+  "version": "1.2.0",
+  "url": "https://github.com/WHLin-bot/chain-captain-os-release/releases/download/v1.2.0/ChainCaptainOS.ino.bin",
+  "notes": "ChainCaptain 8-bit OS v1.2.0"
 }
